@@ -1,0 +1,4 @@
+Name-Parvathi,
+Job-Java developer,
+Salary-50000
+parvathi is a java developer and she is devloped some projects
